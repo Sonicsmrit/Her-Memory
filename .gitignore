@@ -1,0 +1,9 @@
+.vscode
+.venv/
+*.rpa
+*.rpyc
+scripts_out
+Monika.txt
+Yuri.txt
+Natsuki.txt
+Sayori.txt
